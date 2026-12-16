@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الاتصالات الخلوية فائقة السرعة 4G و5G</title>
+<meta name="claude:search" content="عرض تقديمي تفاعلي باللغة العربية عن الاتصالات الخلوية فائقة السرعة والجيلين الرابع والخامس، بتدرجات بنفسجية وتصميم تقني. يحتوي شرائح شرح واستخدامات واقعية وعجلة أسماء دوارة لاختيار الطالبات عشوائياً مع بنك أسئلة ولوحة تحكم ونتائج المسابقة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+
+<style>
+.video-card{
+  width:min(100%,1000px);
+  margin:22px auto 0;
+  padding:18px;
+  border-radius:24px;
+  text-align:center;
+}
+.video-card h2{
+  margin:12px 0 22px;
+}
+.video-card video{
+  display:block;
+  width:100%;
+  max-height:62vh;
+  aspect-ratio:16/9;
+  object-fit:contain;
+  border-radius:16px;
+  background:#080311;
+  border:1px solid var(--line);
+}
+</style>
+</head>
+
+<body>
+
+<div class="prog" id="prog"></div>
+<header class="top">
+  <div class="brand"><i class="fa-solid fa-tower-cell"></i><span>الاتصالات الخلوية فائقة السرعة</span></div>
+  <div class="sp"></div>
+  <button class="ib" id="bMenu" title="كل الشرائح"><i class="fa-solid fa-table-cells-large"></i></button>
+  <button class="ib" id="bSound" title="الصوت"><i class="fa-solid fa-volume-high"></i></button>
+  <button class="ib" id="bPanel" title="لوحة التحكم"><i class="fa-solid fa-sliders"></i></button>
+  <button class="ib" id="bFull" title="ملء الشاشة"><i class="fa-solid fa-expand"></i></button>
+</header>
+
+<main class="deck" id="deck">
+
+<!-- 1 الغلاف -->
+<section class="slide cover" data-title="الغلاف" style="position:relative">
+  <figure class="ph" data-key="cover" style="pointer-events:auto"><svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice"><g stroke="#a78bfa" stroke-width="1.2" fill="none" opacity=".7"><path d="M0 380 L120 300 L260 340 L400 250 L540 320 L680 230 L800 280"/><path d="M0 120 L150 180 L300 110 L450 170 L600 90 L800 150"/></g><g fill="#c4b5fd"><circle cx="120" cy="300" r="4"/><circle cx="260" cy="340" r="4"/><circle cx="400" cy="250" r="5"/><circle cx="540" cy="320" r="4"/><circle cx="680" cy="230" r="5"/><circle cx="150" cy="180" r="4"/><circle cx="300" cy="110" r="4"/><circle cx="450" cy="170" r="5"/><circle cx="600" cy="90" r="4"/></g></svg></figure>
+  <div class="orb rv"><div class="ring"></div><div class="ring"></div><div class="ring"></div><div class="core"><i class="fa-solid fa-tower-broadcast"></i></div></div>
+  <h1 class="rv" style="--d:1">الاتصالات الخلوية فائقة السرعة</h1>
+  <div class="gen rv" style="--d:2"><span>4G</span><span>5G</span></div>
+  <div class="presenter glass rv" style="--d:3"><div class="av">غ</div><div><small>تقديم</small><b>غلا عبدالعزيز المضحي</b></div></div>
+  <div class="rv" style="--d:4;margin-top:26px"><button class="btn" data-go="1">لنبدأ <i class="fa-solid fa-arrow-left"></i></button></div>
+</section>
+
+<!-- 2 مقدمة -->
+<section class="slide" data-title="مقدمة">
+  <div class="grid2">
+    <div>
+      <span class="kick rv"><i class="fa-solid fa-signal"></i> مقدمة</span>
+      <h2 class="st rv" style="--d:1">ما هي الاتصالات الخلوية؟</h2>
+      <p class="lead rv" style="--d:2">شبكة اتصالات لاسلكية تُقسَّم فيها المنطقة إلى <b style="color:var(--lav)">خلايا</b> صغيرة، ولكل خلية برج يخدم الأجهزة داخلها، وينتقل اتصالك من برج لآخر وأنتِ تتحركين دون أن ينقطع. وقد أحدث الجيلان الرابع والخامس <b style="color:var(--lav)">تحولاً في عالم الترفيه والأعمال والطب</b>.</p>
+      <div class="evo">
+        <div class="rv" style="--d:3"><b>1G</b><i class="fa-solid fa-phone"></i><small>مكالمات صوتية</small></div>
+        <div class="rv" style="--d:4"><b>2G</b><i class="fa-solid fa-comment-sms"></i><small>رسائل نصية</small></div>
+        <div class="rv" style="--d:5"><b>3G</b><i class="fa-solid fa-globe"></i><small>إنترنت بالجوال</small></div>
+        <div class="rv" style="--d:6"><b>4G</b><i class="fa-solid fa-film"></i><small>فيديو وتطبيقات</small></div>
+        <div class="rv" style="--d:7"><b>5G</b><i class="fa-solid fa-bolt"></i><small>سرعة فائقة وكل شيء متصل</small></div>
+      </div>
+    </div>
+    <figure class="ph rv" style="--d:2" data-key="intro"><svg viewBox="0 0 400 300"><defs><radialGradient id="hg" cx="50%" cy="50%"><stop offset="0" stop-color="#a78bfa" stop-opacity=".55"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient></defs><g stroke="#c4b5fd" stroke-width="1.5" fill="rgba(124,58,237,.12)"><path d="M200 80 l52 30 v60 l-52 30 l-52-30 v-60z"/><path d="M304 80 l52 30 v60 l-52 30 l-52-30 v-60z"/><path d="M96 80 l52 30 v60 l-52 30 l-52-30 v-60z"/><path d="M148 170 l52 30 v60 l-52 30 l-52-30 v-60z"/><path d="M252 170 l52 30 v60 l-52 30 l-52-30 v-60z"/><path d="M148 -10 l52 30 v60 l-52 30 l-52-30 v-60z"/><path d="M252 -10 l52 30 v60 l-52 30 l-52-30 v-60z"/></g><g fill="url(#hg)"><circle cx="200" cy="140" r="55"/><circle cx="304" cy="140" r="45"/><circle cx="148" cy="230" r="45"/></g><g fill="#ede9fe"><path d="M196 150 l4-28 l4 28z"/><path d="M300 150 l4-28 l4 28z"/><path d="M144 240 l4-28 l4 28z"/><path d="M92 150 l4-28 l4 28z"/><path d="M248 240 l4-28 l4 28z"/></g><path d="M200 128 Q 250 90 300 128" stroke="#fff" stroke-dasharray="5 6" fill="none" stroke-width="2"><animate attributeName="stroke-dashoffset" from="22" to="0" dur="1s" repeatCount="indefinite"/></path><rect x="236" y="96" width="18" height="30" rx="4" fill="#7c3aed" stroke="#fff"/></svg><figcaption class="cap">خلايا الشبكة وأبراجها</figcaption></figure>
+  </div>
+</section>
+
+<!-- 3 الجيل الرابع -->
+<section class="slide" data-title="الجيل الرابع 4G">
+  <div class="grid2">
+    <div>
+      <span class="kick rv"><i class="fa-solid fa-4"></i> الجيل الرابع</span>
+      <h2 class="st rv" style="--d:1">ما هو الجيل الرابع 4G؟</h2>
+      <p class="lead rv" style="--d:2">اختصار لتقنية الاتصالات من <b>الجيل الرابع</b>، وتُعد <b style="color:var(--lav)">أساس اتصالات النطاق العريض المتنقل</b>. يحدد الاتحاد الدولي للاتصالات (ITU) معيار سرعاته.</p>
+      <div class="stats">
+        <div class="stat glass rv" style="--d:3"><i class="fa-solid fa-gauge-high"></i><b><span data-count="100">0</span> Mbps</b><small>سرعة البيانات حتى</small></div>
+        <div class="stat glass rv" style="--d:4"><i class="fa-solid fa-building-columns"></i><b>ITU</b><small>الجهة المحددة للمعيار</small></div>
+        <div class="stat glass rv" style="--d:5"><i class="fa-solid fa-stopwatch"></i><b>~<span data-count="40">0</span> ms</b><small>زمن الوصول</small></div>
+      </div>
+      <div class="chips rv" style="--d:6">
+        <span class="chip"><i class="fa-solid fa-video"></i>بث HD</span><span class="chip"><i class="fa-solid fa-users"></i>مكالمات فيديو</span><span class="chip"><i class="fa-solid fa-map-location-dot"></i>خرائط</span><span class="chip"><i class="fa-solid fa-gamepad"></i>ألعاب</span>
+      </div>
+    </div>
+    <figure class="ph rv" style="--d:2" data-key="g4"><svg viewBox="0 0 400 300"><rect x="150" y="40" width="110" height="210" rx="20" fill="#1e0b3a" stroke="#c4b5fd" stroke-width="2"/><rect x="160" y="62" width="90" height="160" rx="8" fill="url(#sc4)"/><defs><linearGradient id="sc4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#3b0764"/></linearGradient></defs><polygon points="195,120 195,165 228,142" fill="#fff"/><g fill="#c4b5fd"><rect x="290" y="110" width="10" height="20" rx="2"/><rect x="305" y="95" width="10" height="35" rx="2"/><rect x="320" y="80" width="10" height="50" rx="2"/><rect x="335" y="65" width="10" height="65" rx="2" opacity=".35"/></g><text x="315" y="160" text-anchor="middle" fill="#fff" font-family="Alexandria" font-size="28" font-weight="800">4G</text><g stroke="#a78bfa" fill="none" stroke-width="2" opacity=".7"><path d="M70 150 a40 40 0 0 1 40 -40"/><path d="M55 150 a55 55 0 0 1 55 -55"/><path d="M40 150 a70 70 0 0 1 70 -70"/></g><circle cx="110" cy="150" r="6" fill="#ede9fe"/></svg><figcaption class="cap">الإنترنت السريع على الجوال</figcaption></figure>
+  </div>
+</section>
+
+<!-- 4 الجيل الخامس -->
+<section class="slide" data-title="الجيل الخامس 5G">
+  <div class="grid2">
+    <div>
+      <span class="kick rv"><i class="fa-solid fa-5"></i> الجيل الخامس</span>
+      <h2 class="st rv" style="--d:1">ما هو الجيل الخامس 5G؟</h2>
+      <p class="lead rv" style="--d:2">التطور التالي لتقنية شبكة الهاتف المحمول، ويَعِد <b style="color:var(--lav)">بزيادة عرض النطاق الترددي</b> ليربط كل شيء: الهواتف والسيارات والأجهزة الطبية والمدن.</p>
+      <div class="feat">
+        <div class="glass rv" style="--d:3"><i class="fa-solid fa-rocket"></i><div><b>حتى <span data-count="20">0</span> Gbps</b><small>سرعة قصوى للبيانات</small></div></div>
+        <div class="glass rv" style="--d:4"><i class="fa-solid fa-stopwatch-20"></i><div><b>زمن وصول أقل</b><small>استجابة شبه فورية</small></div></div>
+        <div class="glass rv" style="--d:5"><i class="fa-solid fa-road-circle-check"></i><div><b>ازدحام أقل</b><small>حتى مع كثرة المستخدمين</small></div></div>
+        <div class="glass rv" style="--d:6"><i class="fa-solid fa-leaf"></i><div><b>استهلاك أقل للطاقة</b><small>بيانات أكثر بطاقة أقل</small></div></div>
+      </div>
+    </div>
+    <figure class="ph rv" style="--d:2" data-key="g5"><svg viewBox="0 0 400 300"><g stroke="#c4b5fd" stroke-width="2.5" fill="none"><path d="M200 70 L170 260 M200 70 L230 260 M180 195 L220 195 M188 140 L212 140 M175 230 L225 230"/></g><circle cx="200" cy="64" r="9" fill="#ede9fe"/><g stroke="#a78bfa" fill="none" stroke-width="2.5"><path d="M175 50 a35 35 0 0 0 0 30"/><path d="M225 50 a35 35 0 0 1 0 30"/><path d="M160 38 a55 55 0 0 0 0 54" opacity=".6"/><path d="M240 38 a55 55 0 0 1 0 54" opacity=".6"/></g><g stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4 5"><line x1="200" y1="64" x2="60" y2="210"><animate attributeName="stroke-dashoffset" from="18" to="0" dur=".8s" repeatCount="indefinite"/></line><line x1="200" y1="64" x2="340" y2="210"><animate attributeName="stroke-dashoffset" from="18" to="0" dur=".8s" repeatCount="indefinite"/></line><line x1="200" y1="64" x2="70" y2="110"><animate attributeName="stroke-dashoffset" from="18" to="0" dur=".8s" repeatCount="indefinite"/></line><line x1="200" y1="64" x2="330" y2="110"><animate attributeName="stroke-dashoffset" from="18" to="0" dur=".8s" repeatCount="indefinite"/></line></g><g fill="#2e1065" stroke="#c4b5fd" stroke-width="1.5"><circle cx="60" cy="210" r="22"/><circle cx="340" cy="210" r="22"/><circle cx="70" cy="110" r="22"/><circle cx="330" cy="110" r="22"/></g><g fill="#ede9fe" font-family="Font Awesome 6 Free" font-weight="900" font-size="18" text-anchor="middle"><text x="60" y="217">&#xf1b9;</text><text x="340" y="217">&#xf21e;</text><text x="70" y="117">&#xf3cd;</text><text x="330" y="117">&#xf1ad;</text></g><text x="200" y="290" text-anchor="middle" fill="#fff" font-family="Alexandria" font-size="22" font-weight="800">5G</text></svg><figcaption class="cap">برج 5G يربط كل شيء</figcaption></figure>
+  </div>
+</section>
+
+<!-- 5 الاستخدامات -->
+<section class="slide" data-title="استخدامات 5G">
+  <span class="kick rv"><i class="fa-solid fa-lightbulb"></i> استخدامات الجيل الخامس</span>
+  <h2 class="st rv" style="--d:1">استخدامات الجيل الخامس</h2>
+  <p class="lead rv" style="--d:2">أمثلة واقعية على مجالات تستفيد من سرعة 5G وقدرتها على ربط عدد كبير من الأجهزة</p>
+  <div class="uses">
+    <div class="use rv" style="--d:3"><div class="in"><div class="f"><div class="ic"><i class="fa-solid fa-heart-pulse"></i></div><h3>الطب</h3><small>اضغط للتفاصيل</small></div><div class="b">متابعة المرضى عن بُعد باستخدام الساعات والأجهزة الطبية المتصلة التي تقيس مؤشرات مثل نبض القلب وترسل البيانات إلى المختصين لمتابعتها.</div></div></div>
+    <div class="use rv" style="--d:4"><div class="in"><div class="f"><div class="ic"><i class="fa-solid fa-car-side"></i></div><h3>السيارات الذكية</h3><small>اضغط للتفاصيل</small></div><div class="b">تبادل معلومات الطريق والتنبيهات بين المركبات والبنية التحتية، مثل التحذير من الازدحام أو الحوادث أو وجود خطر على الطريق.</div></div></div>
+    <div class="use rv" style="--d:5"><div class="in"><div class="f"><div class="ic"><i class="fa-solid fa-city"></i></div><h3>المدن الذكية</h3><small>اضغط للتفاصيل</small></div><div class="b">ربط حساسات الطرق بإدارة المرور لمراقبة حركة المركبات، ومتابعة مواقف السيارات، وقراءة عدادات الخدمات عن بُعد.</div></div></div>
+    <div class="use rv" style="--d:6"><div class="in"><div class="f"><div class="ic"><i class="fa-solid fa-vr-cardboard"></i></div><h3>الألعاب والبث المباشر</h3><small>اضغط للتفاصيل</small></div><div class="b">دعم بث الفيديو عالي الدقة ومكالمات الفيديو والألعاب السحابية، وتحسين الاتصال عند مشاركة أعداد كبيرة من الأشخاص في الفعاليات.</div></div></div>
+    <div class="use rv" style="--d:7"><div class="in"><div class="f"><div class="ic"><i class="fa-solid fa-house-signal"></i></div><h3>الأجهزة المتصلة</h3><small>اضغط للتفاصيل</small></div><div class="b">ربط أجهزة المنزل مثل الكاميرات والحساسات وأجهزة التكييف، وكذلك حساسات المصانع لمراقبة الآلات واكتشاف الأعطال مبكراً.</div></div></div>
+  </div>
+</section>
+
+<!-- 6 المستقبل -->
+<section class="slide" data-title="مستقبل الاتصالات">
+  <div class="grid2" style="grid-template-columns:1fr">
+    <div>
+      <span class="kick rv"><i class="fa-solid fa-satellite"></i> مستقبل الاتصالات</span>
+      <h2 class="st rv" style="--d:1">مستقبل الاتصالات</h2>
+      <p class="lead rv" style="--d:2">يعمل الباحثون على <b style="color:var(--lav)">الجيل السادس 6G</b> المتوقع قرابة عام 2030: ترددات أعلى، وذكاء اصطناعي داخل الشبكة، وتغطية تصل حتى عبر الأقمار الصناعية، وتجارب مثل المكالمات المجسّمة (الهولوغرام).</p>
+      <div class="tl rv" style="--d:3"><div><b>3G</b></div><div><b>4G</b></div><div class="now"><b>5G</b><small>الآن</small></div><div class="fut"><b>6G</b><small>~2030</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 الخاتمة -->
+<section class="slide" data-title="الخاتمة" style="text-align:center;align-items:center">
+  <span class="kick rv"><i class="fa-solid fa-flag-checkered"></i> الخاتمة</span>
+  <h2 class="st rv" style="--d:1">الخلاصة</h2>
+  <div class="sum" style="max-width:1000px;width:100%">
+    <div class="glass rv" style="--d:2"><i class="fa-solid fa-gauge-high"></i><b>4G</b><small>نقل لنا الإنترنت السريع والفيديو إلى الجوال</small></div>
+    <div class="glass rv" style="--d:3"><i class="fa-solid fa-bolt"></i><b>5G</b><small>سرعة أعلى بكثير وزمن وصول شبه فوري</small></div>
+    <div class="glass rv" style="--d:4"><i class="fa-solid fa-earth-asia"></i><b>المستقبل</b><small>كل شيء متصل: طب ومدن وسيارات ذكية</small></div>
+  </div>
+  <p class="lead rv" style="--d:5;margin:0 auto">شكراً لكم على الاستماع، والحين نبدأ المسابقة</p>
+  <div class="rv" style="--d:6;margin-top:22px"><button class="btn" data-go="8"><i class="fa-solid fa-dharmachakra"></i> انتقل إلى عجلة الأسئلة</button></div>
+</section>
+
+<!-- 8 الفيديو الختامي -->
+<section class="slide" data-title="الفيديو الختامي">
+  <div class="video-card glass">
+    <span class="eyebrow">ختام العرض</span>
+    <h2>رحلة إلى مستقبل الاتصالات</h2>
+    <video controls playsinline preload="metadata">
+      <source src="closing-voice-2.mp4" type="video/mp4">
+      المتصفح لا يدعم تشغيل الفيديو.
+    </video>
+  </div>
+</section>
+
+<!-- 9 العجلة -->
+<section class="slide" data-title="عجلة الأسئلة" id="wheelSlide">
+  <div class="wheelWrap">
+    <div class="wheelBox rv"><div class="pointer"></div><canvas id="wheel"></canvas><button class="hub" id="spin">ابدأ</button></div>
+    <div class="wside">
+      <span class="kick rv"><i class="fa-solid fa-trophy"></i> المسابقة</span>
+      <h2 class="st rv" style="--d:1">عجلة الأسئلة</h2>
+      <p class="lead rv" style="--d:2" id="wMsg">اضغط «ابدأ» لتختار العجلة طالبة عشوائياً</p>
+      <div class="kpis rv" style="--d:3"><div class="kpi glass"><b id="kRem">0</b><small>متبقيات</small></div><div class="kpi glass ok"><b id="kOk">0</b><small>صحيحة</small></div><div class="kpi glass bad"><b id="kBad">0</b><small>خاطئة</small></div></div>
+      <div class="done rv" style="--d:4" id="doneList"></div>
+      <form class="qabs rv" style="--d:5" id="absForm"><input id="absIn" placeholder="اسم طالبة غائبة…" list="nameList"><button class="btn ghost" type="submit"><i class="fa-solid fa-user-slash"></i> غائبة</button></form>
+      <datalist id="nameList"></datalist>
+      <div class="absList" id="absQuick" title="اضغط على الاسم لإرجاعه"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 الإحصائيات -->
+<section class="slide" data-title="الإحصائيات والشكر">
+  <div class="fin">
+    <div class="donut rv" id="donut"><div><span><b id="fPct">0%</b><small>نسبة الإجابات الصحيحة</small></span></div></div>
+    <div>
+      <span class="kick rv"><i class="fa-solid fa-chart-pie"></i> نتائج المسابقة</span>
+      <h2 class="st rv" style="--d:1">شكراً للجميع</h2>
+      <div class="kpis rv" style="--d:2"><div class="kpi glass"><b id="fTot">0</b><small>المشاركين</small></div><div class="kpi glass ok"><b id="fOk">0</b><small>صحيحة</small></div><div class="kpi glass bad"><b id="fBad">0</b><small>خاطئة</small></div></div>
+      <div class="cols rv" style="--d:3"><div class="glass"><h3 style="color:#86efac"><i class="fa-solid fa-circle-check"></i> الإجابات الصحيحة</h3><div class="done" id="fOkL"></div></div><div class="glass"><h3 style="color:#fca5a5"><i class="fa-solid fa-heart"></i> شكراً على المشاركة</h3><div class="done" id="fBadL"></div></div></div>
+      <p class="lead rv" style="--d:4;margin-top:14px">إعداد: <b style="color:var(--lav)">غلا عبدالعزيز المضحي</b></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="bot">
+  <button class="nb" id="prev" title="السابقة"><i class="fa-solid fa-chevron-right"></i></button>
+  <div class="dots" id="dots"></div>
+  <span class="cnt" id="cnt">1 / 10</span>
+  <button class="nb" id="next" title="التالية"><i class="fa-solid fa-chevron-left"></i></button>
+</footer>
+
+<!-- قائمة الشرائح -->
+<div class="ov" id="menuOv"><div class="menu glass" style="background:#1a0933"><button class="x" data-close><i class="fa-solid fa-xmark"></i></button><h2>انتقل إلى أي شريحة</h2><div class="g" id="menuG"></div></div></div>
+
+<!-- نافذة الطالبة والسؤال -->
+<div class="ov" id="qOv"><div class="modal" id="modal">
+  <button class="x" id="mClose" title="إغلاق بدون تسجيل"><i class="fa-solid fa-xmark"></i></button>
+  <div class="timer" id="timer"></div>
+  <div class="mlbl" id="mLbl">الطالبة المختارة</div>
+  <div class="mname" id="mName"></div>
+  <div class="phrase" id="mPhrase"></div>
+  <div id="qArea"></div>
+  <div class="mact" id="mAct"></div>
+</div></div>
+<div class="flash" id="flash"></div>
+
+<!-- لوحة التحكم -->
+<aside class="panel" id="panel">
+  <div class="ph-hd"><i class="fa-solid fa-user-gear" style="font-size:1.4rem;color:var(--lav)"></i><h3>لوحة التحكم<small>غلا عبدالعزيز المضحي</small></h3><button class="x" id="pClose"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="tabs" id="pTabs"><button data-t="names" class="on">الطالبات</button><button data-t="abs">الغائبات</button><button data-t="qs">الأسئلة</button><button data-t="res">النتائج</button><button data-t="set">الإعدادات</button></div>
+  <div class="pb" id="pBody"></div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
